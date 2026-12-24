@@ -1,0 +1,22 @@
+**Week 1 – Data Analytics Internship | ReadyNest Corp.**
+
+During Week 1, I started working on a Sales Data Analytics project using the Tableau Sample Superstore dataset.
+
+**Tools Used:**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Streamlit
+- GitHub
+
+**Work Completed:**
+- Loaded and explored the sales dataset.
+- Checked missing values and duplicate records.
+- Calculated total sales, profit, orders and customers.
+- Created an interactive Streamlit dashboard.
+- Organized project files and uploaded them to GitHub.
+
+This project helped me understand the basic workflow of data analysis, data cleaning and visualization.
+
+#DataAnalytics #Python #Pandas #Streamlit #Internship
