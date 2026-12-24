@@ -1,0 +1,22 @@
+Column,Meaning,Expected data type,Role
+Row ID,Unique row/record identifier,Integer,Identifier
+Order ID,Unique order identifier,String,Identifier
+Order Date,Date the order was placed,Date,Date dimension
+Ship Date,Date the order was shipped,Date,Date dimension
+Ship Mode,Shipping method,String,Category
+Customer ID,Unique customer identifier,String,Identifier
+Customer Name,Customer name,String,Dimension
+Segment,Customer segment,String,Dimension
+Country,Country,String,Geographic dimension
+City,City,String,Geographic dimension
+State,State or province,String,Geographic dimension
+Postal Code,Postal/ZIP code,Numeric or string,Geographic attribute
+Region,Sales region,String,Dimension
+Product ID,Unique product identifier,String,Identifier
+Category,High-level product category,String,Dimension
+Sub-Category,Product sub-category,String,Dimension
+Product Name,Product name,String,Dimension
+Sales,Sales amount for the row,Numeric,Measure / KPI input
+Quantity,Units in the row,Integer,Measure
+Discount,Discount value/rate recorded for the row,Numeric,Measure
+Profit,Profit amount for the row,Numeric,Measure / KPI input

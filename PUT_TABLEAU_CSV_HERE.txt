@@ -1,0 +1,2 @@
+Download the CSV version of Tableau Sample Superstore Sales and save it here as Sample_Superstore.csv.
+Source: https://public.tableau.com/app/learn/sample-data

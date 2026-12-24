@@ -1,0 +1,9 @@
+Week 1 of my Data Analytics internship at ReadyNest Corp. — completed a beginner sales analytics project using Tableau's Sample Superstore educational dataset.
+
+This week's work included project planning, defining business questions and KPIs, setting up Python/Jupyter/GitHub, documenting dataset columns, performing initial data-quality checks with Pandas, and creating a first dashboard prototype with monthly, category-wise, and region-wise sales views.
+
+Tools: Python, Pandas, Jupyter Notebook, Matplotlib/Streamlit, Git and GitHub.
+
+Note: The dataset is Tableau's sample data for a fictitious retail business and is used here for learning and demonstration.
+
+#DataAnalytics #Python #Pandas #DataVisualization #LearningByDoing
